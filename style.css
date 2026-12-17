@@ -1,0 +1,118 @@
+:root {
+  --accent: #5e1488;
+  --text: #071013;
+  --muted: #6c757d;
+  --hover: #7b2cbf;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 20px;
+  flex: 1;
+}
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: #050517; text-decoration: underline; }
+
+.accent { color: var(--accent); }
+.muted { color: var(--muted); }
+.mono { font-family: 'Ubuntu Mono', monospace; }
+
+/* Header */
+.about { text-align: center; }
+
+.avatar {
+  width: 20%;
+  min-width: 140px;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-top: 1.5rem;
+  margin-bottom: .5rem;
+}
+
+.full-name {
+  font-size: x-large;
+  font-weight: 400;
+  margin: .25rem 0;
+}
+
+.email { margin-top: .1rem; }
+
+.socials {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin: .8rem 0;
+}
+.socials a { color: var(--accent); display: inline-flex; }
+.socials a:hover { color: #050517; }
+.cv-link { font-size: 1.15rem; font-weight: 700; }
+
+.intro {
+  text-align: justify;
+  margin-top: 1rem;
+}
+
+/* Sections */
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 500;
+  margin: 2rem 0 .5rem;
+}
+
+.entry { margin-top: .75rem; }
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.entry-title { font-weight: 500; }
+.dates { white-space: nowrap; }
+.entry-sub { font-size: small; }
+
+.project { margin-top: 1rem; }
+.project-title { font-weight: 500; }
+.project-title .mono { font-weight: 400; font-size: .95rem; margin-left: .4rem; }
+.project-desc { font-size: small; text-align: justify; margin-top: .15rem; }
+
+.links { margin-top: .15rem; }
+.links a {
+  padding: 1px 4px;
+  margin-left: -4px;
+  border-radius: 4px;
+  transition: background-color .2s ease-in-out;
+}
+.links a:hover { background: var(--hover); color: #fff; text-decoration: none; }
+
+.plain-list { list-style: none; padding: 0; margin: .5rem 0; }
+.plain-list li { margin: .3rem 0; }
+.plain-list .dates { display: inline-block; min-width: 4.5rem; }
+
+footer {
+  text-align: center;
+  font-size: small;
+  padding: 2.5rem 0 1.25rem;
+}
+
+@media (max-width: 576px) {
+  .entry-head { flex-direction: column; gap: 0; }
+  .avatar { width: 45%; }
+}
